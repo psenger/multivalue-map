@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.1] - 2026-12-20
+
+### Security
+
+- Resolved all critical and high severity Dependabot security alerts across devDependencies (#31, #32, #33)
+- Upgraded transitive devDependencies: `@babel/core` (`7.29.21`), `baseline-browser-mapping` (`2.11.45`), `brace-expansion` (`1.1.22` / `5.1.6`), `browserslist` (`4.29.6`), `cross-spawn` (`7.1.2`), `handlebars` (`4.7.10`), `js-yaml` (`3.15.2` / `4.3.2`), `linkify-it` (`5.0.4`), `markdown-it` (`14.3.4`), `minimatch` (`11.0.19`), `rimraf` (`6.1.5`), and `semver` (`6.3.2` / `7.8.6`)
+- Added `overrides` for `gray-matter` (`^4.0.3`) in `package.json` to remove vulnerable `toml@2.3.6` and deprecated `coffee-script`
+
 ## [1.2.0] - 2026-05-17
 
 ### Added
@@ -41,6 +49,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial tracked release
 
-[unreleased]: https://github.com/psenger/multivalue-map/compare/v1.2.0...HEAD
+[unreleased]: https://github.com/psenger/multivalue-map/compare/v1.2.1...HEAD
+[1.2.1]: https://github.com/psenger/multivalue-map/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/psenger/multivalue-map/compare/v1.1.2...v1.2.0
 [1.1.2]: https://github.com/psenger/multivalue-map/releases/tag/v1.1.2
