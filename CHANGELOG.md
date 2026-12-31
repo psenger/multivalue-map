@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.2] - 2026-12-31
+
+### Changed
+
+- Renamed `.github/workflows/test.yml` to `.github/workflows/ci.yml` with standardized `CI` naming, `dev` + `main` triggers, `permissions: contents: read`, npm caching, and lint/test/build steps (#35, #36)
+- Added `.github/workflows/delete-merged-branch.yml` to automatically delete merged PR head branches while protecting `dev`, `main`, and `master` (#35, #36)
+- Updated `CONTRIBUTING.md` with full SDLC, branching, agentic workflow, and DoD guidance (#35, #36)
+
+### Security
+
+- Bumped `minimatch` from `11.0.19` to `11.0.31` (#34)
+
 ## [1.2.1] - 2026-12-20
 
 ### Security
@@ -49,7 +61,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial tracked release
 
-[unreleased]: https://github.com/psenger/multivalue-map/compare/v1.2.1...HEAD
+[unreleased]: https://github.com/psenger/multivalue-map/compare/v1.2.2...HEAD
+[1.2.2]: https://github.com/psenger/multivalue-map/compare/v1.2.1...v1.2.2
 [1.2.1]: https://github.com/psenger/multivalue-map/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/psenger/multivalue-map/compare/v1.1.2...v1.2.0
 [1.1.2]: https://github.com/psenger/multivalue-map/releases/tag/v1.1.2
